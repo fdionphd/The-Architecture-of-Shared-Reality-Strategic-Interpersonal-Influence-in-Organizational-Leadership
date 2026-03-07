@@ -2,7 +2,7 @@
 **White Paper Series: Advanced Cognitive Dynamics in Business**  
 **Date:** October 2023  
 **Topic:** Cognitive Science, Leadership Development, Organizational Psychology  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
 ---
 ## Executive Summary
@@ -196,11 +196,11 @@ The future of organizational dynamics belongs to those who can navigate this arc
 
 *   **Barsalou, L. W. (1999).** *Perceptual symbol systems.* (On the active construction of experience).
 *   **Cialdini, R. B. (2009).** *Influence: Science and practice.* (Foundational influence mechanics).
-*   **F. Dion, Ph.D. (2023).** [The Architecture of Shared Reality: Strategic Interpersonal Influence in Organizational Leadership](https://doi.org/10.5281/zenodo.18398667). TUOS Press.
+*   **Dion Fryson, Ph.D. (2023).** [The Architecture of Shared Reality: Strategic Interpersonal Influence in Organizational Leadership](https://doi.org/10.5281/zenodo.18398667). TUOS Press.
 *   **Goffman, E. (1959).** *The presentation of self in everyday life.* (Social performance and perception).
 *   **Kahneman, D. (2011).** *Thinking, fast and slow.* (System 1 vs. System 2 processing).
 *   **Siegel, D. J. (2012).** *Mindsight: The new science of personal transformation.* (Internal coherence and integration).
 *   **Thaler, R. H., & Sunstein, C. R. (2008).** *Nudge.* (Context manipulation and choice architecture).
 
 ---
-**Formal Citation:** F. Dion, Ph.D. (2023). *The Architecture of Shared Reality: Strategic Interpersonal Influence in Organizational Leadership*. TUOS Press. DOI: [10.5281/zenodo.18398667](https://doi.org/10.5281/zenodo.18398667)
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *The Architecture of Shared Reality: Strategic Interpersonal Influence in Organizational Leadership*. TUOS Press. DOI: [10.5281/zenodo.18398667](https://doi.org/10.5281/zenodo.18398667)
